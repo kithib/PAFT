@@ -93,3 +93,7 @@ If this work is helpful, please kindly cite as:
 ## Acknowledgement
 
 This repo benefits from [Llama-factory](https://github.com/hiyouga/LLaMA-Factory.git) and [OpenCompass](https://github.com/open-compass/opencompass.git). Thanks for their wonderful works.
+
+## License
+
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies to original contributions in this repository that Chenxing Wei owns or is authorized to license. Upstream code, including LLaMA-Factory and Hugging Face PEFT, and third-party data retain their original terms and notices. See the [Apache License 2.0](LICENSES/Apache-2.0.txt) for components distributed under those terms.
